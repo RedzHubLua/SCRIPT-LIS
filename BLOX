@@ -1,0 +1,2 @@
+REDZ HUB
+loadstring(game:HttpGet("https://raw.githubusercontent.com/RedzHubLua/huy384/refs/heads/main/redzHub", true))()
